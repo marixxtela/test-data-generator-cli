@@ -1,0 +1,137 @@
+{
+  "name": "qa-data",
+  "version": "0.1.0",
+  "description": "Typed factories, multi-database seeding, and snapshots for test data. Works as a CLI and as a library.",
+  "type": "module",
+  "bin": {
+    "qa-data": "./dist/cli.js"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./factories": {
+      "types": "./dist/factories/index.d.ts",
+      "import": "./dist/factories/index.js",
+      "require": "./dist/factories/index.cjs"
+    },
+    "./adapters": {
+      "types": "./dist/adapters/index.d.ts",
+      "import": "./dist/adapters/index.js",
+      "require": "./dist/adapters/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "qa",
+    "testing",
+    "test-data",
+    "fixtures",
+    "faker",
+    "factory",
+    "seed",
+    "snapshot",
+    "cli",
+    "postgres",
+    "mysql",
+    "sqlite",
+    "mongodb"
+  ],
+  "license": "MIT",
+  "author": "Mariana Silva",
+  "homepage": "https://github.com/marixxtela/qa-data#readme",
+  "bugs": {
+    "url": "https://github.com/marixxtela/qa-data/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marixxtela/qa-data.git"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "packageManager": "npm@10.0.0",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "eslint . --max-warnings=0",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "vitest run --config vitest.e2e.config.ts",
+    "prepublishOnly": "npm run build && npm test",
+    "release": "changeset publish",
+    "version": "changeset version",
+    "cli": "node ./dist/cli.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.3.0",
+    "@inquirer/prompts": "^7.2.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "cosmiconfig": "^9.0.0",
+    "cosmiconfig-typescript-loader": "^6.1.0",
+    "knex": "^3.1.0",
+    "ora": "^8.1.1"
+  },
+  "peerDependencies": {
+    "better-sqlite3": "^11.0.0",
+    "mongodb": "^6.0.0",
+    "mysql2": "^3.0.0",
+    "pg": "^8.0.0",
+    "zod": "^3.23.8"
+  },
+  "peerDependenciesMeta": {
+    "better-sqlite3": {
+      "optional": true
+    },
+    "mongodb": {
+      "optional": true
+    },
+    "mysql2": {
+      "optional": true
+    },
+    "pg": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.10",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "@vitest/coverage-v8": "^2.1.8",
+    "better-sqlite3": "^11.7.0",
+    "eslint": "^9.17.0",
+    "mongodb": "^6.12.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.31.0",
+    "prettier": "^3.4.2",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "zod": "^3.23.8"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

@@ -1,0 +1,8 @@
+dist
+coverage
+node_modules
+MANUAL.md
+*.lockb
+package-lock.json
+.changeset/*.md
+!.changeset/README.md

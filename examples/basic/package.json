@@ -1,0 +1,11 @@
+{
+  "name": "qa-data-example-basic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "qa-data generate user --count 50 --seed 42 --output output/users.json"
+  },
+  "devDependencies": {
+    "qa-data": "*"
+  }
+}

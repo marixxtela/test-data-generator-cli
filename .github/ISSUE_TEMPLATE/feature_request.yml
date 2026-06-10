@@ -1,0 +1,27 @@
+name: Feature request
+description: Propose a new capability or a change to an existing one.
+labels: [enhancement, needs-triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do that qa-data does not let you do today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Be concrete. API sketch, sample CLI invocation, or a link to prior art are all welcome.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: contributing
+    attributes:
+      label: Are you willing to send a PR?
+      options:
+        - label: Yes, I can work on this.
+        - label: I would like guidance before opening a PR.

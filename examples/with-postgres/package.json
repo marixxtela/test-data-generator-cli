@@ -1,0 +1,19 @@
+{
+  "name": "qa-data-example-with-postgres",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "qa-data seed --env test --seed 42",
+    "snapshot": "qa-data snapshot --name baseline",
+    "restore": "qa-data restore --name baseline --yes",
+    "clean": "qa-data clean --env test --yes",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "pg": "^8.13.0",
+    "qa-data": "*",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

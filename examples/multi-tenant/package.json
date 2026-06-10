@@ -1,0 +1,15 @@
+{
+  "name": "qa-data-example-multi-tenant",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "schema": "tsx scripts/schema.ts",
+    "seed": "npm run schema && qa-data seed --env test --seed 7"
+  },
+  "devDependencies": {
+    "better-sqlite3": "^11.7.0",
+    "qa-data": "*",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

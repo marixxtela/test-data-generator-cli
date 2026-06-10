@@ -1,0 +1,49 @@
+name: Bug report
+description: Something is broken in qa-data.
+labels: [bug, needs-triage]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: qa-data version
+      placeholder: '0.1.0'
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node version
+      placeholder: '20.10.0'
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options:
+        - PostgreSQL
+        - MySQL
+        - SQLite
+        - MongoDB
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: The fastest way to get this fixed is a runnable repro. A failing test in a fork is ideal.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true

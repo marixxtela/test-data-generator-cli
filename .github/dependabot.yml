@@ -1,0 +1,35 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '09:00'
+      timezone: America/Sao_Paulo
+    open-pull-requests-limit: 5
+    groups:
+      tooling:
+        patterns:
+          - 'tsup'
+          - 'vitest'
+          - '@vitest/*'
+          - 'typescript'
+          - 'eslint*'
+          - '@typescript-eslint/*'
+          - 'prettier'
+      runtime:
+        patterns:
+          - 'knex'
+          - 'zod'
+          - 'chalk'
+          - 'ora'
+          - '@faker-js/faker'
+          - 'commander'
+          - '@inquirer/*'
+          - 'cosmiconfig*'
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
