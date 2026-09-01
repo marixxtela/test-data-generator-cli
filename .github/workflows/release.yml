@@ -35,7 +35,7 @@ jobs:
       - run: npm test
 
       - id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
           publish: npm run release
           version: npm run version
